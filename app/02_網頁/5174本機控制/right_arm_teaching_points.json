@@ -1,0 +1,95 @@
+{
+  "arm_side": "right",
+  "serial_port": "COM5",
+  "world_unit": "mm",
+  "points": [
+    {
+      "id": "P41",
+      "conveyor_x_mm": 1000.0,
+      "conveyor_y_mm": 50.0,
+      "robot_x_mm": 133.662,
+      "robot_y_mm": -110.045,
+      "robot_z_mm": 52.501,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "P31",
+      "conveyor_x_mm": 800.0,
+      "conveyor_y_mm": 50.0,
+      "robot_x_mm": 180.688,
+      "robot_y_mm": 82.944,
+      "robot_z_mm": 52.506,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "V1",
+      "conveyor_x_mm": 900.0,
+      "conveyor_y_mm": 120.0,
+      "robot_x_mm": 223.686,
+      "robot_y_mm": 20.011,
+      "robot_z_mm": 52.255,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "V2",
+      "conveyor_x_mm": 760.0,
+      "conveyor_y_mm": 100.0,
+      "robot_x_mm": 213.675,
+      "robot_y_mm": 159.97,
+      "robot_z_mm": 52.226,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "V3",
+      "conveyor_x_mm": 1060.0,
+      "conveyor_y_mm": 100.0,
+      "robot_x_mm": 207.648,
+      "robot_y_mm": -139.018,
+      "robot_z_mm": 52.23,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "V5",
+      "conveyor_x_mm": 950.0,
+      "conveyor_y_mm": 100.0,
+      "robot_x_mm": 208.663,
+      "robot_y_mm": -31.042,
+      "robot_z_mm": 51.965,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "V4",
+      "conveyor_x_mm": 850.0,
+      "conveyor_y_mm": 100.0,
+      "robot_x_mm": 211.663,
+      "robot_y_mm": 68.965,
+      "robot_z_mm": 51.961,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    },
+    {
+      "id": "V6",
+      "conveyor_x_mm": 900.0,
+      "conveyor_y_mm": 110.0,
+      "robot_x_mm": 218.661,
+      "robot_y_mm": 17.952,
+      "robot_z_mm": 51.675,
+      "robot_a_deg": 0.0,
+      "robot_b_deg": 0.0,
+      "robot_c_deg": 0.0
+    }
+  ]
+}

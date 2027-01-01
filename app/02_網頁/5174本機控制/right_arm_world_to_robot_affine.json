@@ -1,0 +1,42 @@
+{
+  "model_type": "affine_world_xy_to_right_robot_cartesian_xy",
+  "world_unit": "mm",
+  "robot_xy_unit": "mm",
+  "input": "conveyor world X,Y",
+  "output": "right-arm raw Cartesian X,Y",
+  "selected_point_ids": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "formula": {
+    "robot_x_mm": {
+      "world_x_coefficient": -0.020939421157684174,
+      "world_y_coefficient": 0.658452644710577,
+      "constant": 163.51716167664645
+    },
+    "robot_y_mm": {
+      "world_x_coefficient": -0.9966747504989999,
+      "world_y_coefficient": 0.01544381237522785,
+      "constant": 915.1650179640721
+    }
+  },
+  "residuals_mm": {
+    "V1": 3.8265546616179853e-13,
+    "V2": 0.7675998813858551,
+    "V3": 0.8893631941565381,
+    "V4": 0.5793960721097591,
+    "V5": 1.2165580237681461
+  },
+  "mean_residual_mm": 0.6905834342841362,
+  "max_residual_mm": 1.2165580237681461,
+  "fixed_pose_observation": {
+    "mean_robot_z_mm": 52.12739999999999,
+    "robot_a_deg": 0.0,
+    "robot_b_deg": 0.0,
+    "robot_c_deg": 0.0
+  },
+  "safety_note": "This model is coordinate data only. Validate it at a safe approach height before any suction or automated motion."
+}

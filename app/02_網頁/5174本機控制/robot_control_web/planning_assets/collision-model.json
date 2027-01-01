@@ -1,0 +1,1047 @@
+{
+  "schema": "mirobot-collision-model/v1",
+  "definition": {
+    "name": "wlkata_mirobot_description",
+    "root": "base_link",
+    "units": "m, rad",
+    "source": {
+      "repository": "https://github.com/wlkata/Wlkata_Mirobot_Ros2",
+      "commit": "c0a7ad4e43f4f5e2633d298cbdd847b890f15008",
+      "urdfSha256": "e9473c77ff2e1555a4110afb749f2052755689e9d18f99f3070a9139c7a07fc3"
+    },
+    "links": [
+      {
+        "name": "base_link",
+        "mesh": "assets/meshes/base_link.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.75294,
+          0.75294,
+          0.75294,
+          1.0
+        ],
+        "sha256": "ba0cba82479f16229607515af67667100a69846254cf66ecea0933204eba68a9"
+      },
+      {
+        "name": "link1",
+        "mesh": "assets/meshes/link1.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.75294,
+          0.75294,
+          0.75294,
+          1.0
+        ],
+        "sha256": "9376f574022fa04678d3c32f5207f533bcfe7350ee315f8173e35cbf6cc2e9aa"
+      },
+      {
+        "name": "link2",
+        "mesh": "assets/meshes/link2.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.75294,
+          0.75294,
+          0.75294,
+          1.0
+        ],
+        "sha256": "efdf7af4ce3cf4f76378b01d65fbd7debb2bf5cc17b5b8b8d76ae218c685fc4c"
+      },
+      {
+        "name": "link3",
+        "mesh": "assets/meshes/link3.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.75294,
+          0.75294,
+          0.75294,
+          1.0
+        ],
+        "sha256": "6d17d549cd468fbfb4ce29398d848cfcc28968d1f637eaaafa9f7070a7b33cc6"
+      },
+      {
+        "name": "link4",
+        "mesh": "assets/meshes/link4.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.752941176470588,
+          0.752941176470588,
+          0.752941176470588,
+          1.0
+        ],
+        "sha256": "7168c08846240bec32f05b3c159862121cc2f213dd3fd5631c79898e41dd9eb1"
+      },
+      {
+        "name": "link5",
+        "mesh": "assets/meshes/link5.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.752941176470588,
+          0.752941176470588,
+          0.752941176470588,
+          1.0
+        ],
+        "sha256": "7f67cd422c3c1faf66e60667a39813b31317c6ef4df6148b3450d6a75318fffa"
+      },
+      {
+        "name": "link6",
+        "mesh": "assets/meshes/link6.STL",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rgba": [
+          0.752941176470588,
+          0.752941176470588,
+          0.752941176470588,
+          1.0
+        ],
+        "sha256": "812d3e28f991c6049a6187683124d5a97ae61bafcd364337793917b8111539da"
+      }
+    ],
+    "joints": [
+      {
+        "name": "joint1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "link1",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.127
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limit": {
+          "lower": -1.919,
+          "upper": 2.792
+        }
+      },
+      {
+        "name": "joint2",
+        "type": "revolute",
+        "parent": "link1",
+        "child": "link2",
+        "origin": {
+          "xyz": [
+            0.029687,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            -1.5708,
+            -1.5708,
+            0.0
+          ]
+        },
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limit": {
+          "lower": -0.61,
+          "upper": 1.221
+        }
+      },
+      {
+        "name": "joint3",
+        "type": "revolute",
+        "parent": "link2",
+        "child": "link3",
+        "origin": {
+          "xyz": [
+            0.108,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limit": {
+          "lower": -2.094,
+          "upper": 1.047
+        }
+      },
+      {
+        "name": "joint4",
+        "type": "revolute",
+        "parent": "link3",
+        "child": "link4",
+        "origin": {
+          "xyz": [
+            0.02,
+            0.16875,
+            0.0
+          ],
+          "rpy": [
+            -1.5708,
+            0.0,
+            0.0
+          ]
+        },
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limit": {
+          "lower": -3.141,
+          "upper": 2.53
+        }
+      },
+      {
+        "name": "joint5",
+        "type": "revolute",
+        "parent": "link4",
+        "child": "link5",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            1.5708,
+            -1.5708,
+            0.0
+          ]
+        },
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "limit": {
+          "lower": -3.49,
+          "upper": 0.523
+        }
+      },
+      {
+        "name": "joint6",
+        "type": "revolute",
+        "parent": "link5",
+        "child": "link6",
+        "origin": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rpy": [
+            -1.5708,
+            0.0,
+            0.0
+          ]
+        },
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "limit": {
+          "lower": -6.283,
+          "upper": 6.283
+        }
+      }
+    ],
+    "missing": [
+      "使用者實際吸盤安裝與 TCP 校準",
+      "J2 圓筒實測行程與裝配校準",
+      "實際盒子、輸送帶與全場位置"
+    ]
+  },
+  "j2": {
+    "revision": "2026-10-12-gap-fix",
+    "units": "m",
+    "source_blend": "Mirobot_J2_Reference_Assembly_GapFixed.blend",
+    "source_sha256": "a333e5fff4a627d1f103619c878871486ce2dcec6bcea4a49fac3d240f9c17a1",
+    "parts": [
+      {
+        "name": "Shoulder_Turntable_Frame",
+        "parent": "fixed",
+        "mesh": "assets/j2/Shoulder_Turntable_Frame.stl",
+        "sha256": "f24240da05d3c3fd767ba8d9814270ed8bf19eeee00179a727340939aa306ac8",
+        "triangles": 4088,
+        "color": [
+          0.3199999928474426,
+          0.3700000047683716,
+          0.4099999964237213,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.001"
+      },
+      {
+        "name": "Rear_Cylinder_Yoke",
+        "parent": "fixed",
+        "mesh": "assets/j2/Rear_Cylinder_Yoke.stl",
+        "sha256": "1e3151cdc9ac7cb68e1f9f5dbcf1edf15a16dfb03911b94b15816428ab792b83",
+        "triangles": 3048,
+        "color": [
+          0.3199999928474426,
+          0.3700000047683716,
+          0.4099999964237213,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.002"
+      },
+      {
+        "name": "Rear_Vented_Cover",
+        "parent": "fixed",
+        "mesh": "assets/j2/Rear_Vented_Cover.stl",
+        "sha256": "5f4c0a77487f4e5c4879c8f0667b51f181fa5445541941b7582597e054d278a2",
+        "triangles": 3826,
+        "color": [
+          0.3199999928474426,
+          0.3700000047683716,
+          0.4099999964237213,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.062"
+      },
+      {
+        "name": "Shoulder_Motor_Reference",
+        "parent": "fixed",
+        "mesh": "assets/j2/Shoulder_Motor_Reference.stl",
+        "sha256": "2e84994649cf6fd18ff440aca86781887ea0c49721861efd22cf5792f8d29a50",
+        "triangles": 1414,
+        "color": [
+          0.06499999761581421,
+          0.07500000298023224,
+          0.09000000357627869,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.063"
+      },
+      {
+        "name": "Fixed_Shoulder_Cover",
+        "parent": "fixed",
+        "mesh": "assets/j2/Fixed_Shoulder_Cover.stl",
+        "sha256": "598cc49ab30d54ebc1057afe82dc0b2737bc7584c8545a4c78959ea04f0e0496",
+        "triangles": 3378,
+        "color": [
+          0.3199999928474426,
+          0.3700000047683716,
+          0.4099999964237213,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.064"
+      },
+      {
+        "name": "A_Main_Axis_Pin_Reference",
+        "parent": "fixed",
+        "mesh": "assets/j2/A_Main_Axis_Pin_Reference.stl",
+        "sha256": "7c190386613cd6a2ce8dac8ff4684e48a6ade386a2011344f254130dfaee30c8",
+        "triangles": 124,
+        "color": [
+          0.11999999731779099,
+          0.15000000596046448,
+          0.18000000715255737,
+          1.0
+        ],
+        "source": "Estimated connector pin"
+      },
+      {
+        "name": "B_Rear_Axis_Pin_Reference",
+        "parent": "fixed",
+        "mesh": "assets/j2/B_Rear_Axis_Pin_Reference.stl",
+        "sha256": "89bad1e02b28ed14bd776dcc850f0983327c2fc95cb9c226152ecdcca6782f5c",
+        "triangles": 124,
+        "color": [
+          0.11999999731779099,
+          0.15000000596046448,
+          0.18000000715255737,
+          1.0
+        ],
+        "source": "Estimated connector pin"
+      },
+      {
+        "name": "J2_Orange_Upper_Arm",
+        "parent": "upper",
+        "mesh": "assets/j2/J2_Orange_Upper_Arm.stl",
+        "sha256": "24f7ed8036d0f16d73372cdc08f5aaaa8a0d773f6afa1076b61cb64445804800",
+        "triangles": 9672,
+        "color": [
+          0.8999999761581421,
+          0.2849999964237213,
+          0.03500000014901161,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.058"
+      },
+      {
+        "name": "C_Front_Axis_Pin_Reference",
+        "parent": "upper",
+        "mesh": "assets/j2/C_Front_Axis_Pin_Reference.stl",
+        "sha256": "12426d95b3cf00e70112029808b136dae696e959db112ecabe2f4f1f92fa58f6",
+        "triangles": 124,
+        "color": [
+          0.11999999731779099,
+          0.15000000596046448,
+          0.18000000715255737,
+          1.0
+        ],
+        "source": "Estimated connector pin"
+      },
+      {
+        "name": "Cylinder_Outer_Housing",
+        "parent": "body",
+        "mesh": "assets/j2/Cylinder_Outer_Housing.stl",
+        "sha256": "da908bb32d87d1ac873de07bff25de86871aa408d5bccce6c5441de0febefa69",
+        "triangles": 8068,
+        "color": [
+          0.3199999928474426,
+          0.3700000047683716,
+          0.4099999964237213,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.060"
+      },
+      {
+        "name": "Cylinder_Inner_Rod",
+        "parent": "rod",
+        "mesh": "assets/j2/Cylinder_Inner_Rod.stl",
+        "sha256": "cc9f4132d6a2b43055d691692ff2b4369ddc538b22a8e3d6235c5970c6eecd71",
+        "triangles": 2260,
+        "color": [
+          0.3199999928474426,
+          0.3700000047683716,
+          0.4099999964237213,
+          1.0
+        ],
+        "source": "Mirobot_Complete_Source.059"
+      }
+    ],
+    "rearInFrame": [
+      -0.04752010852098465,
+      -0.029737329110503197,
+      -0.009050250053405762
+    ],
+    "frontInUpper": [
+      -0.004221330862492323,
+      -0.022611388936638832,
+      -0.02973760850727558
+    ],
+    "hingeNormalInFrame": [
+      -3.6199901387590216e-06,
+      -1.0,
+      -1.3104328386304154e-11
+    ],
+    "registration": {
+      "method": "Shoulder and elbow axes registered to official URDF; upper mating plane aligned",
+      "uniformScale": 0.740648005199864,
+      "referenceAxisSpanMm": 145.81825754601536,
+      "officialAxisSpanMm": 108.00000157317628,
+      "sourceMatingGapMm": 0.2,
+      "registeredMatingGapMm": 0.1481296010399728,
+      "hardwareCalibrated": false
+    },
+    "limits": {
+      "jointControl": "Unchanged official URDF limits",
+      "nativePreviewDegrees": [
+        0,
+        30
+      ],
+      "hardwareStrokeVerified": false
+    },
+    "golden": [
+      {
+        "officialJ2Degrees": 0,
+        "bodyWorld": [
+          0.9961113929748535,
+          -3.6059145713807084e-06,
+          0.0881032943725586,
+          0.0,
+          -3.6199901387590216e-06,
+          -1.0,
+          -1.3104328386304154e-11,
+          0.0,
+          0.0881032943725586,
+          -3.1892000151856337e-07,
+          -0.9961113929748535,
+          0.0,
+          -0.04752010852098465,
+          -0.029737329110503197,
+          0.11794975399971008,
+          1.0
+        ],
+        "rodWorld": [
+          0.9961113929748535,
+          -3.6059145713807084e-06,
+          0.08810330927371979,
+          0.0,
+          -3.6199901387590216e-06,
+          -1.0,
+          -1.3104328386304154e-11,
+          0.0,
+          0.08810330927371979,
+          -3.1892005836198223e-07,
+          -0.9961113929748535,
+          0.0,
+          0.0070755197666585445,
+          -0.029737526550889015,
+          0.12277859449386597,
+          1.0
+        ],
+        "frontWorld": [
+          0.0070755197666585445,
+          -0.029737526550889015,
+          0.12277859449386597
+        ],
+        "rearWorld": [
+          -0.04752010852098465,
+          -0.029737329110503197,
+          0.11794975399971008
+        ]
+      },
+      {
+        "officialJ2Degrees": -15,
+        "bodyWorld": [
+          0.9998787045478821,
+          -3.6195508528180653e-06,
+          -0.015577131882309914,
+          0.0,
+          -3.6199901387590216e-06,
+          -1.0,
+          -1.3104328386304154e-11,
+          0.0,
+          -0.015577131882309914,
+          5.6402164716473635e-08,
+          -0.9998787045478821,
+          0.0,
+          -0.04752010852098465,
+          -0.029737329110503197,
+          0.11794975399971008,
+          1.0
+        ],
+        "rodWorld": [
+          0.9998786449432373,
+          -3.61955062544439e-06,
+          -0.01557703223079443,
+          0.0,
+          -3.6199901387590216e-06,
+          -1.0,
+          -1.3104328386304154e-11,
+          0.0,
+          -0.01557703223079443,
+          5.6401805892392076e-08,
+          -0.9998786449432373,
+          0.0,
+          0.008938565850257874,
+          -0.029737534001469612,
+          0.11707019060850143,
+          1.0
+        ],
+        "frontWorld": [
+          0.008938565850257874,
+          -0.029737534001469612,
+          0.11707019060850143
+        ],
+        "rearWorld": [
+          -0.04752010852098465,
+          -0.029737329110503197,
+          0.11794975399971008
+        ]
+      },
+      {
+        "officialJ2Degrees": -30,
+        "bodyWorld": [
+          0.9951394200325012,
+          -3.60239369001647e-06,
+          -0.098476342856884,
+          0.0,
+          -3.6199901387590216e-06,
+          -1.0,
+          -1.3104328386304154e-11,
+          0.0,
+          -0.098476342856884,
+          3.5649645724333823e-07,
+          -0.9951394200325012,
+          0.0,
+          -0.04752010852098465,
+          -0.029737329110503197,
+          0.11794975399971008,
+          1.0
+        ],
+        "rodWorld": [
+          0.9951393604278564,
+          -3.6023934626427945e-06,
+          -0.09847638756036758,
+          0.0,
+          -3.6199901387590216e-06,
+          -1.0,
+          -1.3104328386304154e-11,
+          0.0,
+          -0.09847638756036758,
+          3.564965993518854e-07,
+          -0.9951393604278564,
+          0.0,
+          0.012215572409331799,
+          -0.029737545177340508,
+          0.11203847080469131,
+          1.0
+        ],
+        "frontWorld": [
+          0.012215572409331799,
+          -0.029737545177340508,
+          0.11203847080469131
+        ],
+        "rearWorld": [
+          -0.04752010852098465,
+          -0.029737329110503197,
+          0.11794975399971008
+        ]
+      }
+    ]
+  },
+  "parts": [
+    {
+      "name": "base_link",
+      "parent": "base_link",
+      "group": 0,
+      "centre": [
+        0.0,
+        0.0,
+        33.69481489062208
+      ],
+      "half": [
+        79.99999821186066,
+        79.99999821186066,
+        33.69481489062411
+      ]
+    },
+    {
+      "name": "link3",
+      "parent": "link3",
+      "group": 3,
+      "centre": [
+        8.942494168877602,
+        38.229137659072876,
+        6.029998883605003
+      ],
+      "half": [
+        37.76211850345135,
+        74.74086433649063,
+        37.469999864697456
+      ]
+    },
+    {
+      "name": "link4",
+      "parent": "link4",
+      "group": 4,
+      "centre": [
+        -0.003744848072528839,
+        1.4623478055000305,
+        -20.522971637547016
+      ],
+      "half": [
+        14.096030034124851,
+        21.8876451253891,
+        35.257029347121716
+      ]
+    },
+    {
+      "name": "link5",
+      "parent": "link5",
+      "group": 4,
+      "centre": [
+        -0.008565839380025864,
+        7.539891637861729,
+        1.2865965254604816
+      ],
+      "half": [
+        10.755850467830896,
+        16.740127466619015,
+        12.213756795972586
+      ]
+    },
+    {
+      "name": "Shoulder_Turntable_Frame",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        -11.691330932080746,
+        -2.9744207859039307,
+        -38.200147449970245
+      ],
+      "half": [
+        37.68141660839319,
+        38.79502788186073,
+        23.10004085302353
+      ]
+    },
+    {
+      "name": "Rear_Cylinder_Yoke",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        -34.694516099989414,
+        -29.58705835044384,
+        -21.050214767456055
+      ],
+      "half": [
+        18.825641833245754,
+        20.075006410479546,
+        17.99996942281723
+      ]
+    },
+    {
+      "name": "Rear_Vented_Cover",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        -27.627442963421345,
+        14.07531090080738,
+        -15.788521617650986
+      ],
+      "half": [
+        20.90665604919195,
+        20.882820710539818,
+        11.488419026136398
+      ]
+    },
+    {
+      "name": "Shoulder_Motor_Reference",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        29.68723385129124,
+        30.580400954931974,
+        -2.975679934024811
+      ],
+      "half": [
+        28.455908759497106,
+        41.120090056210756,
+        31.431563198566437
+      ]
+    },
+    {
+      "name": "Fixed_Shoulder_Cover",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        26.135153835639358,
+        -3.9994344115257263,
+        -11.901501566171646
+      ],
+      "half": [
+        27.551871025934815,
+        19.840192049741745,
+        35.79847887158394
+      ]
+    },
+    {
+      "name": "A_Main_Axis_Pin_Reference",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        29.686937108635902,
+        -17.150665167719126,
+        0.0
+      ],
+      "half": [
+        2.7404222637414932,
+        7.069125305861235,
+        2.7403980493545532
+      ]
+    },
+    {
+      "name": "B_Rear_Axis_Pin_Reference",
+      "parent": "link1",
+      "group": 1,
+      "centre": [
+        -47.5201103836298,
+        -29.60919961333275,
+        -9.050246328115463
+      ],
+      "half": [
+        1.3332422822713852,
+        20.7381509244442,
+        1.3331659138202667
+      ]
+    },
+    {
+      "name": "J2_Orange_Upper_Arm",
+      "parent": "link2",
+      "group": 2,
+      "centre": [
+        53.00149600952864,
+        -1.1204732581973076,
+        -30.097743030637503
+      ],
+      "half": [
+        71.75337988883257,
+        27.332481928169727,
+        16.110020224004984
+      ]
+    },
+    {
+      "name": "C_Front_Axis_Pin_Reference",
+      "parent": "link2",
+      "group": 2,
+      "centre": [
+        -4.2213271372020245,
+        -22.611388936638832,
+        -27.242367155849934
+      ],
+      "half": [
+        1.3331659138202667,
+        1.3331659138202667,
+        6.816926412284374
+      ]
+    },
+    {
+      "name": "Cylinder_Outer_Housing",
+      "parent": "body",
+      "group": 2,
+      "centre": [
+        14.859870076179504,
+        -0.00027334317564964294,
+        1.862645149230957e-06
+      ],
+      "half": [
+        25.50000697374344,
+        14.250001404434443,
+        15.638204291462898
+      ]
+    },
+    {
+      "name": "Cylinder_Inner_Rod",
+      "parent": "rod",
+      "group": 2,
+      "centre": [
+        -24.212533026002347,
+        -0.0002728775143623352,
+        1.3969838619232178e-06
+      ],
+      "half": [
+        27.587468386627734,
+        9.660002775490284,
+        9.660003241151571
+      ]
+    },
+    {
+      "name": "05_Bellows_13x17mm",
+      "parent": "link6",
+      "group": 4,
+      "centre": [
+        0.0,
+        -2.6645352591003757e-15,
+        41.50000028312206
+      ],
+      "half": [
+        6.500000134110451,
+        6.500000134110451,
+        8.500000461935997
+      ]
+    },
+    {
+      "name": "04_Coupler_Brass",
+      "parent": "link6",
+      "group": 4,
+      "centre": [
+        -0.3375241067260504,
+        0.2234617713838798,
+        32.31249935925007
+      ],
+      "half": [
+        4.828199511393905,
+        4.773009801283479,
+        0.687500461935997
+      ]
+    },
+    {
+      "name": "03_Body_With_Air_Port",
+      "parent": "link6",
+      "group": 4,
+      "centre": [
+        -0.11332635767757893,
+        4.514234606176613,
+        22.687499411404133
+      ],
+      "half": [
+        4.895196994766593,
+        8.86223977431655,
+        8.937499485909939
+      ]
+    },
+    {
+      "name": "02_Screw_Disk_D18mm",
+      "parent": "link6",
+      "group": 4,
+      "centre": [
+        0.0,
+        0.0,
+        11.55000040307641
+      ],
+      "half": [
+        8.999999612569809,
+        8.999999612569809,
+        2.1999995224177837
+      ]
+    },
+    {
+      "name": "01_Mounting_Neck",
+      "parent": "link6",
+      "group": 4,
+      "centre": [
+        -0.0022496096789836884,
+        0.00410713255405426,
+        4.675000440329313
+      ],
+      "half": [
+        8.939828258007765,
+        8.938650600612164,
+        4.675000440329313
+      ]
+    }
+  ],
+  "source_hashes": {
+    "assets\\meshes\\base_link.STL": "ba0cba82479f16229607515af67667100a69846254cf66ecea0933204eba68a9",
+    "assets\\meshes\\link3.STL": "6d17d549cd468fbfb4ce29398d848cfcc28968d1f637eaaafa9f7070a7b33cc6",
+    "assets\\meshes\\link4.STL": "7168c08846240bec32f05b3c159862121cc2f213dd3fd5631c79898e41dd9eb1",
+    "assets\\meshes\\link5.STL": "7f67cd422c3c1faf66e60667a39813b31317c6ef4df6148b3450d6a75318fffa",
+    "assets\\j2\\Shoulder_Turntable_Frame.stl": "f24240da05d3c3fd767ba8d9814270ed8bf19eeee00179a727340939aa306ac8",
+    "assets\\j2\\Rear_Cylinder_Yoke.stl": "1e3151cdc9ac7cb68e1f9f5dbcf1edf15a16dfb03911b94b15816428ab792b83",
+    "assets\\j2\\Rear_Vented_Cover.stl": "5f4c0a77487f4e5c4879c8f0667b51f181fa5445541941b7582597e054d278a2",
+    "assets\\j2\\Shoulder_Motor_Reference.stl": "2e84994649cf6fd18ff440aca86781887ea0c49721861efd22cf5792f8d29a50",
+    "assets\\j2\\Fixed_Shoulder_Cover.stl": "598cc49ab30d54ebc1057afe82dc0b2737bc7584c8545a4c78959ea04f0e0496",
+    "assets\\j2\\A_Main_Axis_Pin_Reference.stl": "7c190386613cd6a2ce8dac8ff4684e48a6ade386a2011344f254130dfaee30c8",
+    "assets\\j2\\B_Rear_Axis_Pin_Reference.stl": "89bad1e02b28ed14bd776dcc850f0983327c2fc95cb9c226152ecdcca6782f5c",
+    "assets\\j2\\J2_Orange_Upper_Arm.stl": "24f7ed8036d0f16d73372cdc08f5aaaa8a0d773f6afa1076b61cb64445804800",
+    "assets\\j2\\C_Front_Axis_Pin_Reference.stl": "12426d95b3cf00e70112029808b136dae696e959db112ecabe2f4f1f92fa58f6",
+    "assets\\j2\\Cylinder_Outer_Housing.stl": "da908bb32d87d1ac873de07bff25de86871aa408d5bccce6c5441de0febefa69",
+    "assets\\j2\\Cylinder_Inner_Rod.stl": "cc9f4132d6a2b43055d691692ff2b4369ddc538b22a8e3d6235c5970c6eecd71",
+    "assets\\suction\\Mirobot_Suction_13x17x50_D18.glb": "17a8a838cf68ecf07e4b9c544dbcc0397e122c5b3ef40e43171f4f642782f1d5",
+    "assets/robot.json": "97bf23b8071bce7bd4878e8dd91b8da972afb332df209c784d7b8be200c89b80",
+    "assets/j2/assembly.json": "1aed6320dd87264fd449f9645da90181fcb7e8f29a64a8540e8047e467912976",
+    "assets/mirobot.urdf": "e9473c77ff2e1555a4110afb749f2052755689e9d18f99f3070a9139c7a07fc3"
+  },
+  "revision": "d54400b9b60576f925f78daa9420a845cf73bb8d2f5992d28cccd45ed9546e86"
+}

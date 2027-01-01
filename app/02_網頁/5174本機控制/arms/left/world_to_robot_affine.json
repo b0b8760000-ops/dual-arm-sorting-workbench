@@ -1,0 +1,41 @@
+{
+  "a11": -0.04007499999999888,
+  "a12": -0.9725805555555606,
+  "tx": 453.5919444444443,
+  "a21": 0.9649399999999984,
+  "a22": -0.024705555555549985,
+  "ty": -874.496555555555,
+  "ok": true,
+  "model_type": "temporary_left_arm_world_xy_to_robot_xy",
+  "point_count": 4,
+  "mean_error_mm": 0.6039777635716683,
+  "max_error_mm": 1.2079555271429738,
+  "selected_point_ids": [
+    "L12",
+    "L32",
+    "L31",
+    "L02"
+  ],
+  "source": "existing_right_arm_world_to_robot_affine",
+  "target_z_mm": 42.45,
+  "residuals_mm": {
+    "L12": 1.2079555271429738,
+    "L32": 0.603977763571568,
+    "L31": 4.522982653395374e-13,
+    "L02": 0.6039777635716792
+  },
+  "excluded_validation": {
+    "point_id": "L13",
+    "predicted_raw_xy_mm": {
+      "x": 252.18575000000004,
+      "y": -10.250499999999988
+    },
+    "actual_raw_xy_mm": {
+      "x": 253.683,
+      "y": -9.957
+    },
+    "error_mm": 1.5257456578669484
+  },
+  "created_at_utc": "2026-12-11T06:20:09Z",
+  "source_file": "arms/left/world_to_robot_affine.json"
+}

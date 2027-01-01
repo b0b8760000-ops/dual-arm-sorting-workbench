@@ -1,0 +1,10 @@
+# Dynamic pick / YOLO env (app\.venv-vision) - pinned to what the working system actually loaded (cv2 4.11, numpy 1.26.4, torch 2.11.0 CPU)
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.4.49
+numpy==1.26.4
+opencv-python==4.11.0.86
+pyserial==3.5
+wlkata-mirobot-python==0.1.14
+requests
+lap==0.5.14  # 追蹤用；沒先裝的話程式會自己上網裝

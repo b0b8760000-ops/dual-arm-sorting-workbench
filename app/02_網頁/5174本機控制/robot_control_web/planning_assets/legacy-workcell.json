@@ -1,0 +1,123 @@
+{
+  "schema": "mirobot-workcell/v1",
+  "revision": "right-arm-proposed-20261013-v1-558021c839b979c0",
+  "model_revision": "d54400b9b60576f925f78daa9420a845cf73bb8d2f5992d28cccd45ed9546e86",
+  "units": {
+    "position": "mm",
+    "angles": "rad"
+  },
+  "measured": {
+    "belt_length": 1480,
+    "overall_width": 400,
+    "green_width": 300,
+    "table_ruler_start": 610,
+    "table_ruler_end": 1210,
+    "table_width": 320,
+    "base_ruler_start": 835,
+    "base_ruler_end": 995,
+    "table_minus_belt_z": 0,
+    "rail_height": 3,
+    "base_to_green_gap": 39,
+    "photo_outer_top_z": 270,
+    "photo_cup_z": 190,
+    "box_outer": [
+      150,
+      150,
+      60
+    ],
+    "products": {
+      "correction_tape": [
+        112,
+        30,
+        16
+      ],
+      "eraser": [
+        45,
+        20,
+        15
+      ]
+    }
+  },
+  "assumed": {
+    "base_to_green_gap_is_rim_gap": true,
+    "near_rail_width": 30,
+    "near_rail_sensitivity": [
+      30,
+      39,
+      50
+    ],
+    "table_inner_edge_at_outer_rail": true,
+    "zero_pose_faces_belt": true,
+    "box_wall": 3,
+    "box_floor": 3,
+    "table_edge_margin": 10,
+    "collision_margin": 5,
+    "self_collision_margin": 1,
+    "tool_offset": 50,
+    "release_object_bottom_above_rim": 10,
+    "lift_height": 140,
+    "product_yaw_deg": 90,
+    "cycle_start_degrees": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "unmodelled": [
+      "camera gantry",
+      "hoses and wiring",
+      "second arm",
+      "box contents",
+      "suction compliance and carrying dynamics"
+    ]
+  },
+  "search": {
+    "max_mesh_motion_per_step": 4,
+    "motion_radius_bounds": [
+      600,
+      500,
+      350,
+      200,
+      200,
+      120
+    ]
+  },
+  "base_s": 915,
+  "green_x": 119,
+  "boxes": [
+    {
+      "id": "correction_tape",
+      "label": "立可帶瑕疵盒",
+      "centre": [
+        -20,
+        -180
+      ],
+      "ruler_s": 735
+    },
+    {
+      "id": "eraser",
+      "label": "橡皮擦瑕疵盒",
+      "centre": [
+        -20,
+        180
+      ],
+      "ruler_s": 1095
+    }
+  ],
+  "physical_approval": false,
+  "default_pick": {
+    "product": "correction_tape",
+    "ruler_s": 915,
+    "belt_inset": 61
+  },
+  "limitations": [
+    "右手臂、停帶、物品長邊沿輸送帶，固定垂直吸取",
+    "J4 固定為零；有限 IK 分支與自動中繼點，非全域最佳解",
+    "以部件包圍盒與離散取樣驗證；非連續碰撞證明",
+    "39 mm 暫視為基座外緣至綠帶距離；近側外框寬暫定 30 mm",
+    "TCP、基座方向、J2 行程尚未實機校準",
+    "未建模：相機門架、氣管、第二手臂、盒內堆積與負載動態"
+  ]
+}

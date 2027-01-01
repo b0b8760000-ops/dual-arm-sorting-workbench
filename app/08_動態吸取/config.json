@@ -1,0 +1,195 @@
+{
+  "_說明": "動態吸取參數表。標示 null 或「待量測」的值，要在現場量好後填入；空跑(dry)與實吸(live)模式遇到 null 會拒絕啟動。座標系沿用 5174：世界 X = 輸送帶下游方向(mm)，世界 Y = 從右側綠帶邊緣往內(mm)。",
+
+  "belt": {
+    "speed_mm_s": 24.46,
+    "_speed_來源": "5174 workcell.json：200 mm / 8.45 s，只量過 1 次，請重測後更新",
+    "speed_tolerance_ratio": 0.15,
+    "_speed_tolerance_說明": "鏡頭量到的速度和上面的固定速度差超過這個比例，就不吸、記成未攔截"
+  },
+
+  "lanes": [
+    {"id": "L4", "arm": "right", "y_min_mm": 0,     "y_max_mm": 67.5,  "priority": 1},
+    {"id": "L3", "arm": "right", "y_min_mm": 67.5,  "y_max_mm": 125.5, "priority": 0},
+    {"id": "L2", "arm": "left",  "y_min_mm": 187.5, "y_max_mm": 245,   "priority": 0},
+    {"id": "L1", "arm": "left",  "y_min_mm": 245,   "y_max_mm": 310,   "priority": 1}
+  ],
+  "_lanes_說明": "2026-11-30 實測滑道(從右側綠帶邊緣往內)：L4 5-65、L3 70-123、中間 128-185 停用、L2 190-242、L1 248-303。道與道之間 5 mm 的間隔各分一半給兩邊，避免鏡頭誤差讓物品掉到「沒有道」。priority 0 = 內側(同時到先吸)。",
+
+  "camera": {
+    "index": 3,
+    "width": 1280,
+    "height": 720,
+    "roi": [0, 225, 1280, 720],
+    "_roi_說明": "只在這個像素範圍內辨識 (x1,y1,x2,y2)。由 last.py 的 640x480 設定等比例換算到 1280x720",
+    "homography_file": "../02_網頁/5174本機控制/overhead_measurement_calibrations.json",
+    "device_id": "e7da593d77fcf42b",
+    "_device_id_說明": "上面檔案裡有兩台相機 03d569cd02d2c8fa、e7da593d77fcf42b，請填俯視鏡頭那一台",
+    "exposure": null,
+    "_exposure_說明": "null = 自動曝光。填數字 = 固定曝光（DirectShow：-5 約 1/32 秒、-7 約 1/128 秒，越小越暗），用來壓低橡皮擦表面反光。可在 12 頁「鏡頭曝光」改"
+  },
+
+  "vision": {
+    "model_path": "best (9).pt",
+    "_model_path_說明": "相對於本資料夾；請把 best (9).pt 放進本資料夾，或改成完整路徑",
+    "products": ["correction-tape", "eraser"],
+    "defect_class": "defect",
+    "conf_threshold": 0.25,
+    "product_threshold": 0.5,
+    "image_size": 640,
+    "max_area_ratio": 0.4,
+    "min_seen_frames": 3,
+    "max_missing_frames": 8,
+    "speed_window": 12,
+    "product_sizes_mm": {"eraser": [45, 20], "correction-tape": [112, 30]},
+    "shape_tolerance_ratio": 0.2,
+    "edge_margin_px": 5,
+    "max_tilt_deg": 90,
+    "defect_conf_by_product": {"eraser": 0.15, "correction-tape": 0.25},
+    "save_item_images": true,
+    "_defect_conf_說明": "瑕疵信心門檻依產品分開：橡皮擦較難認先放低到 0.15。每件結束會存一張截圖到 debug_items/（檔名含判定、張數、最高瑕疵信心），用來查誤判、調門檻",
+    "min_complete_frames": 5,
+    "min_defect_frames": 3,
+    "defect_ratio": 0.25,
+    "relink_max_gap_s": 1.5,
+    "relink_tolerance_mm": 25,
+    "_形狀判定說明": "只用「形狀完整」的畫面判定：框沒碰到辨識範圍邊緣，而且換成 mm 後長寬和 product_sizes_mm 差在 shape_tolerance_ratio 內。瑕疵要在 min_defect_frames 張以上、而且佔完整畫面 defect_ratio 以上才算 NG（物品完全離開鏡頭後才下判定，判定 NG 才通知手臂）；完整畫面少於 min_complete_frames 張就記成未判定（不算良品）。同一件被切成兩段時，在 relink_max_gap_s 秒、relink_tolerance_mm 內接回同一件。尺寸來自 workcell.json（橡皮擦 45x20、立可帶 112x30）"
+  },
+
+  "link": {
+    "host": "127.0.0.1",
+    "port": 50555,
+    "_說明": "視覺程式和手臂程式在同一台電腦，用本機 UDP 傳訊，不經過網路"
+  },
+
+  "render": {
+    "enabled": false,
+    "api_url": "https://example.invalid/api/device/inspection",
+    "system_id": "YOUR_SYSTEM_ID",
+    "data_mode": "TEST",
+    "_金鑰": "請在終端機設定環境變數 DEVICE_API_KEY，金鑰不要寫進這個檔案"
+  },
+
+  "timing": {
+    "lead_time_s": 2.1,
+    "left_lead_offset_s": 0.5,
+    "_lead_time_說明": "初估值。物品預計到達吸取點前多久送出下降指令；空跑時用十字標記校正",
+    "lateral_move_s": 3,
+    "_lateral_move_說明": "換道(內側→外側)整段需要的時間。lateral_move_at=hover 時只在等待高度橫移約 64 mm（25 mm/s 約 2.6 秒），2026-12-01 設 3.0 留餘裕。11 頁量到的 5.97 秒是先升到安全高度再換道的方式，不適用",
+    "tie_window_s": 0.5,
+    "_tie_window_說明": "兩道物品預計到達時間相差小於這個秒數，視為同時到，先吸內側",
+    "late_tolerance_s": 0.15,
+    "lock_before_s": 0.4,
+    "use_item_speed": true,
+    "item_speed_weight": 0.5,
+    "_use_item_speed_說明": "物品速度在完整畫面樣本至少 20 張、歷時至少 1 秒、與帶速差在容許內時，按 item_speed_weight 與設定帶速混合。樣本不足或 use_item_speed=false 時沿用設定帶速。",
+    "cycle_estimate_s": 19.0,
+    "skip_box_cycle_estimate_s": 4.0,
+    "_cycle_estimate_說明": "排程用的初始一圈秒數。已跑過同滑道、同產品時，改用本次啟動最近一圈加 0.5 秒。",
+    "_lock_before_說明": "下降前多久停止用鏡頭修正時間（手臂下來會擋住鏡頭）",
+    "vacuum_dwell_s": 0.3,
+    "stale_track_s": 3.0
+  },
+
+  "arms": {
+    "right": {
+      "enabled": true,
+      "port": "COM3",
+      "pick_x_mm": 840,
+      "_pick_x_說明": "吸取點在輸送帶上的世界 X(mm)。3D 模型推算：920 正前方 L4 吸不到，840 兩道都可（見 右手臂點位計算.md）",
+      "travel_speed_mm_min": 4800,
+      "descend_speed_mm_min": 3000,
+      "belt_z": null,
+      "_belt_z_說明": "吸盤口剛好碰到皮帶面(紙剛好卡住)時的手臂 Z。各道量的值填在 lanes 裡；這裡只在某道沒填時當預設",
+      "heights_above_belt_mm": {
+        "hover": 40,
+        "safe": 100,
+        "release": 90,
+        "pick": {"eraser": 14, "correction-tape": 15}
+      },
+      "_heights_說明": "吸盤口離皮帶面的高度(mm)。實際手臂 Z = belt_z + 這裡的值。pick = 物品厚度(橡皮擦15、修正帶16)再壓 1 mm",
+      "lateral_move_at": "hover",
+      "_lateral_move_at_說明": "輸送帶沒有隔板，換道在等待高度直接橫移即可；改 safe 則先升到安全高度再橫移",
+      "lanes": {
+        "L3": {"x": 202.2, "y": 72.1, "belt_z": 37.72, "world_y": 96.5},
+        "L4": {"x": 138.4, "y": 71.2, "belt_z": 35.71, "world_y": 35}
+      },
+      "_lanes_說明": "X、Y 由世界 X=840、滑道中心 L3 Y=96.5、L4 Y=35 經示教模型換算，2026-11-30 上機確認兩道都對準十字；belt_z 為同日用紙實測(紙剛好卡住)",
+      "align_to_item": true,
+      "follow_belt": true,
+      "world_x_slope": [0.004170179203155182, -0.9907808965957202],
+      "lift_forward_mm": 10,
+      "continuous_path": true,
+      "stage1_dry_verified": false,
+      "_stage1_dry_verified_說明": "先在 12 頁勾選『空跑也走到收集盒』，驗證跟帶路線與水平搬運。現場確認後再改 true，才會將這兩項用於實吸。",
+      "_continuous_path_說明": "升到安全高度後，沿外圈的水平 G1 段逐段等 ok 接收回覆，整段最後才確認到位。先用完整路線空跑確認韌體行為；改 false 回到逐點確認到位。",
+      "_follow_belt_說明": "碰到物品後以帶速順著皮帶走 帶速×vacuum_dwell_s（約 7 mm），再一邊往前 lift_forward_mm 一邊小幅抬升，之後升到安全高度。world_x_slope = 世界 X 每 1 mm 對應手臂 X、Y（取自 03 頁換算）。",
+      "world_y_slope": [1.0370554485878327, 0.014165296062168764],
+      "min_reach_radius_mm": 137,
+      "_align_說明": "對準物品：手臂在滑道中心(上面 x,y 與 world_y)上方等待，排到這件 NG 後先依鏡頭量到的世界 Y 平移到物品正上方再下降。world_y_slope = 世界 Y 每 1 mm 對應手臂 X、Y 的變化(取自 03 頁同一個換算)。3D 模型：L4 世界 Y 小於約 12 手臂縮不到，所以離底座小於 min_reach_radius_mm 時往道中心收。改 false 就回到一律對準滑道中心",
+      "ng_boxes": {
+        "eraser": {"x": -21.22, "y": -188.61},
+        "correction-tape": {"x": -22.76, "y": 177.98}
+      },
+      "_ng_boxes_說明": "依物品放不同收集盒。2026-12-01 使用者給的盒子世界座標：立可帶盒 (730, -120)、橡皮擦盒 (1100, -120)，用 03 頁同一個世界→手臂換算得到手臂座標（舊值：橡皮擦 51.4,-191.9、立可帶 -35.07,198.99，取自 06 頁盒位）。哪個盒放哪種物品沿用舊設定的左右邊：手臂 Y 正 = 立可帶、Y 負 = 橡皮擦，與 workcell.json 一致",
+      "_點位說明": "X、Y 是右手臂自己的 Cartesian 座標(mm)"
+    },
+    "left": {
+      "continuous_path": true,
+      "lift_forward_mm": 10.0,
+      "follow_belt": true,
+      "align_to_item": true,
+      "enabled": true,
+      "port": "COM5",
+      "pick_x_mm": 993.0,
+      "travel_speed_mm_min": 4800,
+      "descend_speed_mm_min": 3000,
+      "belt_z": null,
+      "heights_above_belt_mm": {
+            "hover": 40.0,
+            "safe": 100.0,
+            "release": 77.344,
+            "pick": {
+                  "eraser": 14.0,
+                  "correction-tape": 15.0
+            }
+      },
+      "lateral_move_at": "hover",
+      "lanes": {
+            "L2": {
+                  "world_y": 216.0,
+                  "x": 203.65,
+                  "y": 77.99,
+                  "belt_z": 27.42
+            },
+            "L1": {
+                  "world_y": 275.5,
+                  "x": 146.67,
+                  "y": 78.01,
+                  "belt_z": 27.44
+            }
+      },
+      "ng_boxes": {
+            "eraser": {
+                  "x": 14.578,
+                  "y": 187.858
+            },
+            "correction-tape": {
+                  "x": -14.596,
+                  "y": -187.857
+            }
+      },
+      "_說明": "左手臂連線方式確認後再啟用",
+      "world_x_slope": [
+            -0.04007499999999888,
+            0.9649399999999984
+      ],
+      "world_y_slope": [
+            -0.9725805555555606,
+            -0.024705555555549985
+      ],
+      "min_reach_radius_mm": 137.0,
+      "stage1_dry_verified": false
+}
+  }
+}

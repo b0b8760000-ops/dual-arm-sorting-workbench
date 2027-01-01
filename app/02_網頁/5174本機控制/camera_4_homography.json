@@ -1,0 +1,113 @@
+{
+  "camera_index": 4,
+  "image_width": 1280,
+  "image_height": 720,
+  "world_unit": "mm",
+  "pixel_to_conveyor_homography": [
+    [
+      -0.15105881420649683,
+      0.11753323516350077,
+      522.7448684925554
+    ],
+    [
+      -0.012012637837745673,
+      -0.21880230242265866,
+      164.6823478283068
+    ],
+    [
+      -0.0007045266664039296,
+      0.00016867978140060896,
+      1.0
+    ]
+  ],
+  "marker_observations": [
+    {
+      "id": "P21",
+      "pixel_u": 253.0,
+      "pixel_v": 532.0,
+      "world_x_mm": 600.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P31",
+      "pixel_u": 695.0,
+      "pixel_v": 575.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P41",
+      "pixel_u": 915.0,
+      "pixel_v": 596.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P51",
+      "pixel_u": 1051.0,
+      "pixel_v": 612.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P61",
+      "pixel_u": 1138.0,
+      "pixel_v": 620.0,
+      "world_x_mm": 1400.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P62",
+      "pixel_u": 1115.0,
+      "pixel_v": 454.0,
+      "world_x_mm": 1400.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P52",
+      "pixel_u": 1025.0,
+      "pixel_v": 410.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P42",
+      "pixel_u": 894.0,
+      "pixel_v": 351.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P32",
+      "pixel_u": 684.0,
+      "pixel_v": 254.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P43",
+      "pixel_u": 879.0,
+      "pixel_v": 178.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P53",
+      "pixel_u": 1008.0,
+      "pixel_v": 268.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P63",
+      "pixel_u": 1099.0,
+      "pixel_v": 330.0,
+      "world_x_mm": 1400.0,
+      "world_y_mm": 280.0
+    }
+  ],
+  "fit_error_mm": {
+    "mean": 1.5514809512591035,
+    "max": 5.847639530494986
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "a11": 0.004170179203155182,
+  "a12": 1.0370554485878327,
+  "tx": 98.64205724061922,
+  "a21": -0.9907808965957202,
+  "a22": 0.014165296062168764,
+  "ty": 902.9509563301046,
+  "ok": true,
+  "model_type": "temporary_right_arm_world_xy_to_robot_xy",
+  "point_count": 5,
+  "mean_error_mm": 0.7723626052565405,
+  "max_error_mm": 1.225479190873955,
+  "selected_point_ids": [
+    "P32",
+    "P22",
+    "P42",
+    "P51",
+    "V2"
+  ],
+  "source": "existing_right_arm_world_to_robot_affine",
+  "target_z_mm": 52.5,
+  "residuals_mm": {
+    "P32": 0.7509505348174437,
+    "P22": 0.2931944801477827,
+    "P42": 1.225479190873955,
+    "P51": 1.1579555057772224,
+    "V2": 0.4342333146662993
+  },
+  "excluded_validation": {
+    "point_id": "V1",
+    "predicted_raw_xy_mm": {
+      "x": 122.30229165458451,
+      "y": 209.6876346343439
+    },
+    "actual_raw_xy_mm": {
+      "x": 127.673,
+      "y": 214.997
+    },
+    "error_mm": 7.552077112791171
+  },
+  "created_at_utc": "2026-09-15T02:22:10Z",
+  "source_file": "right_arm_web_world_to_robot_affine.json"
+}

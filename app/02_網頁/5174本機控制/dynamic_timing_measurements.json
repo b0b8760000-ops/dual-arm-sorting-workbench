@@ -1,0 +1,383 @@
+{
+  "belt_trials": [
+    {
+      "trial_id": "camera:6dfac09ae3eb4c34889ac008067080b5:1",
+      "source": "camera",
+      "device_id": "e7da593d77fcf42b",
+      "track_id": 1,
+      "speed_mm_s": 23.22,
+      "vx_mm_s": 23.22,
+      "vy_mm_s": -0.11,
+      "duration_s": 9.281,
+      "frame_count": 196,
+      "note": "",
+      "recorded_at": 1796109508.7967823
+    },
+    {
+      "trial_id": "camera:6dfac09ae3eb4c34889ac008067080b5:2",
+      "source": "camera",
+      "device_id": "e7da593d77fcf42b",
+      "track_id": 2,
+      "speed_mm_s": 23.12,
+      "vx_mm_s": 23.12,
+      "vy_mm_s": -0.11,
+      "duration_s": 9.359,
+      "frame_count": 198,
+      "note": "",
+      "recorded_at": 1796109509.5720098
+    },
+    {
+      "trial_id": "camera:96c52b3e6104471e92000b005769347b:1",
+      "source": "camera",
+      "device_id": "e7da593d77fcf42b",
+      "track_id": 1,
+      "speed_mm_s": 25.6,
+      "vx_mm_s": 25.6,
+      "vy_mm_s": 0.04,
+      "duration_s": 7.25,
+      "frame_count": 65,
+      "note": "",
+      "recorded_at": 1796113089.300191
+    },
+    {
+      "trial_id": "camera:96c52b3e6104471e92000b005769347b:2",
+      "source": "camera",
+      "device_id": "e7da593d77fcf42b",
+      "track_id": 2,
+      "speed_mm_s": 25.16,
+      "vx_mm_s": 25.16,
+      "vy_mm_s": -0.17,
+      "duration_s": 8.485,
+      "frame_count": 81,
+      "note": "",
+      "recorded_at": 1796113109.5217638
+    },
+    {
+      "trial_id": "camera:96c52b3e6104471e92000b005769347b:3",
+      "source": "camera",
+      "device_id": "e7da593d77fcf42b",
+      "track_id": 3,
+      "speed_mm_s": 25.22,
+      "vx_mm_s": 25.22,
+      "vy_mm_s": 0.22,
+      "duration_s": 8.297,
+      "frame_count": 75,
+      "note": "",
+      "recorded_at": 1796113131.054982
+    }
+  ],
+  "arm_runs": [
+    {
+      "run_id": "6f019a853766",
+      "kind": "descend",
+      "kind_label": "下降／上升",
+      "started_at": "2026-11-30T09:38:53.553656+00:00",
+      "speed_mm_s": 25.0,
+      "repeat_target": 5,
+      "points": {
+        "lane_a": {
+          "x": 202.2,
+          "y": 72.1
+        },
+        "hover_z": 77.3,
+        "safe_z": 137.72,
+        "pick_z": 51.72
+      },
+      "repeats": [
+        {
+          "index": 1,
+          "segments": {
+            "下降": 1.09,
+            "上升": 1.062
+          },
+          "steps": [
+            {
+              "label": "下降到吸取高度",
+              "seconds": 1.09
+            },
+            {
+              "label": "回到等待高度",
+              "seconds": 1.062
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "segments": {
+            "下降": 1.069,
+            "上升": 1.069
+          },
+          "steps": [
+            {
+              "label": "下降到吸取高度",
+              "seconds": 1.069
+            },
+            {
+              "label": "回到等待高度",
+              "seconds": 1.069
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "segments": {
+            "下降": 1.062,
+            "上升": 1.08
+          },
+          "steps": [
+            {
+              "label": "下降到吸取高度",
+              "seconds": 1.062
+            },
+            {
+              "label": "回到等待高度",
+              "seconds": 1.08
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "segments": {
+            "下降": 1.072,
+            "上升": 1.075
+          },
+          "steps": [
+            {
+              "label": "下降到吸取高度",
+              "seconds": 1.072
+            },
+            {
+              "label": "回到等待高度",
+              "seconds": 1.075
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "segments": {
+            "下降": 1.081,
+            "上升": 1.076
+          },
+          "steps": [
+            {
+              "label": "下降到吸取高度",
+              "seconds": 1.081
+            },
+            {
+              "label": "回到等待高度",
+              "seconds": 1.076
+            }
+          ]
+        }
+      ],
+      "status": "done",
+      "detail": "",
+      "finished_at": "2026-11-30T09:39:09.541604+00:00"
+    },
+    {
+      "run_id": "ce6a5173dc8d",
+      "kind": "lane_change",
+      "kind_label": "換道",
+      "started_at": "2026-12-01T05:41:29.181126+00:00",
+      "speed_mm_s": 25.0,
+      "repeat_target": 5,
+      "points": {
+        "lane_a": {
+          "x": 202.2,
+          "y": 72.1
+        },
+        "hover_z": 77.3,
+        "safe_z": 137.72,
+        "lane_b": {
+          "x": 138.4,
+          "y": 71.2
+        },
+        "lateral_mode": "safe"
+      },
+      "repeats": [
+        {
+          "index": 1,
+          "segments": {
+            "換道 A→B": 5.797,
+            "換道 B→A": 5.973
+          },
+          "steps": [
+            {
+              "label": "升到安全高度",
+              "seconds": 1.493
+            },
+            {
+              "label": "橫移到 B",
+              "seconds": 2.35
+            },
+            {
+              "label": "降到 B 等待高度",
+              "seconds": 1.954
+            },
+            {
+              "label": "升到安全高度",
+              "seconds": 2.137
+            },
+            {
+              "label": "橫移回 A",
+              "seconds": 2.35
+            },
+            {
+              "label": "降到 A 等待高度",
+              "seconds": 1.485
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "segments": {
+            "換道 A→B": 5.785,
+            "換道 B→A": 5.981
+          },
+          "steps": [
+            {
+              "label": "升到安全高度",
+              "seconds": 1.493
+            },
+            {
+              "label": "橫移到 B",
+              "seconds": 2.36
+            },
+            {
+              "label": "降到 B 等待高度",
+              "seconds": 1.933
+            },
+            {
+              "label": "升到安全高度",
+              "seconds": 2.138
+            },
+            {
+              "label": "橫移回 A",
+              "seconds": 2.347
+            },
+            {
+              "label": "降到 A 等待高度",
+              "seconds": 1.497
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "segments": {
+            "換道 A→B": 5.968,
+            "換道 B→A": 5.777
+          },
+          "steps": [
+            {
+              "label": "升到安全高度",
+              "seconds": 1.499
+            },
+            {
+              "label": "橫移到 B",
+              "seconds": 2.35
+            },
+            {
+              "label": "降到 B 等待高度",
+              "seconds": 2.119
+            },
+            {
+              "label": "升到安全高度",
+              "seconds": 1.922
+            },
+            {
+              "label": "橫移回 A",
+              "seconds": 2.366
+            },
+            {
+              "label": "降到 A 等待高度",
+              "seconds": 1.489
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "segments": {
+            "換道 A→B": 6.002,
+            "換道 B→A": 5.979
+          },
+          "steps": [
+            {
+              "label": "升到安全高度",
+              "seconds": 1.488
+            },
+            {
+              "label": "橫移到 B",
+              "seconds": 2.385
+            },
+            {
+              "label": "降到 B 等待高度",
+              "seconds": 2.129
+            },
+            {
+              "label": "升到安全高度",
+              "seconds": 2.122
+            },
+            {
+              "label": "橫移回 A",
+              "seconds": 2.359
+            },
+            {
+              "label": "降到 A 等待高度",
+              "seconds": 1.498
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "segments": {
+            "換道 A→B": 5.968,
+            "換道 B→A": 5.799
+          },
+          "steps": [
+            {
+              "label": "升到安全高度",
+              "seconds": 1.501
+            },
+            {
+              "label": "橫移到 B",
+              "seconds": 2.36
+            },
+            {
+              "label": "降到 B 等待高度",
+              "seconds": 2.108
+            },
+            {
+              "label": "升到安全高度",
+              "seconds": 1.935
+            },
+            {
+              "label": "橫移回 A",
+              "seconds": 2.369
+            },
+            {
+              "label": "降到 A 等待高度",
+              "seconds": 1.494
+            }
+          ]
+        }
+      ],
+      "status": "done",
+      "detail": "",
+      "finished_at": "2026-12-01T05:42:33.440582+00:00"
+    }
+  ],
+  "last_points": {
+    "kind": "lane_change",
+    "lane_a": {
+      "x": 202.2,
+      "y": 72.1
+    },
+    "hover_z": 77.3,
+    "safe_z": 137.72,
+    "lane_b": {
+      "x": 138.4,
+      "y": 71.2
+    },
+    "lateral_mode": "safe"
+  }
+}

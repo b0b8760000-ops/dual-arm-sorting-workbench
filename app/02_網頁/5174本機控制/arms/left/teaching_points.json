@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "purpose": "temporary left-arm low-Z world-to-robot teaching",
+  "points": [
+    {
+      "id": "L13",
+      "world_x_mm": 900.0,
+      "world_y_mm": 170.0,
+      "target_z_mm": 42.45,
+      "cartesian": {
+        "x": 253.683,
+        "y": -9.957,
+        "z": 42.449,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-12-11T06:05:47Z"
+    },
+    {
+      "id": "L12",
+      "world_x_mm": 900.0,
+      "world_y_mm": 200.0,
+      "target_z_mm": 42.45,
+      "cartesian": {
+        "x": 223.676,
+        "y": -9.985,
+        "z": 42.446,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-12-11T06:12:25Z"
+    },
+    {
+      "id": "L31",
+      "world_x_mm": 1000.0,
+      "world_y_mm": 260.0,
+      "target_z_mm": 42.45,
+      "cartesian": {
+        "x": 160.646,
+        "y": 84.02,
+        "z": 42.436,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-12-11T06:15:41Z"
+    },
+    {
+      "id": "L32",
+      "world_x_mm": 1000.0,
+      "world_y_mm": 200.0,
+      "target_z_mm": 42.45,
+      "cartesian": {
+        "x": 218.667,
+        "y": 84.999,
+        "z": 42.44,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-12-11T06:17:07Z"
+    },
+    {
+      "id": "L02",
+      "world_x_mm": 800.0,
+      "world_y_mm": 200.0,
+      "target_z_mm": 42.45,
+      "cartesian": {
+        "x": 226.682,
+        "y": -107.989,
+        "z": 42.45,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-12-11T06:19:55Z"
+    }
+  ]
+}

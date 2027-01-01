@@ -1,0 +1,120 @@
+{
+  "camera_index": 3,
+  "image_width": 1280,
+  "image_height": 720,
+  "world_unit": "mm",
+  "pixel_to_conveyor_homography": [
+    [
+      -10.609131126590524,
+      -5.510802284845784,
+      -18486.794166944903
+    ],
+    [
+      -14.155973426692784,
+      -15.759533113415493,
+      9531.528942640327
+    ],
+    [
+      -0.04507926768298924,
+      -0.006165600458334149,
+      1.0
+    ]
+  ],
+  "marker_observations": [
+    {
+      "id": "P23",
+      "pixel_u": 1220.0,
+      "pixel_v": 530.0,
+      "world_x_mm": 600.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P33",
+      "pixel_u": 769.0,
+      "pixel_v": 575.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P43",
+      "pixel_u": 555.0,
+      "pixel_v": 599.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P53",
+      "pixel_u": 427.0,
+      "pixel_v": 616.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P63",
+      "pixel_u": 342.0,
+      "pixel_v": 622.0,
+      "world_x_mm": 1400.0,
+      "world_y_mm": 280.0
+    },
+    {
+      "id": "P22",
+      "pixel_u": 1180.0,
+      "pixel_v": 150.0,
+      "world_x_mm": 600.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P32",
+      "pixel_u": 763.0,
+      "pixel_v": 322.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P42",
+      "pixel_u": 558.0,
+      "pixel_v": 407.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P52",
+      "pixel_u": 435.0,
+      "pixel_v": 460.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P62",
+      "pixel_u": 349.0,
+      "pixel_v": 494.0,
+      "world_x_mm": 1400.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "P41",
+      "pixel_u": 562.0,
+      "pixel_v": 181.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P51",
+      "pixel_u": 441.0,
+      "pixel_v": 275.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 50.0
+    },
+    {
+      "id": "P61",
+      "pixel_u": 361.0,
+      "pixel_v": 338.0,
+      "world_x_mm": 1400.0,
+      "world_y_mm": 50.0
+    }
+  ],
+  "fit_error_mm": {
+    "mean": 1.905680825272131,
+    "max": 7.315729785507381
+  }
+}

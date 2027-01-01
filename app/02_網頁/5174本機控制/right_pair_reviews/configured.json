@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "first_cycle": 11.989,
+  "model_id": "configured",
+  "weights": "46257badc919574dffaf8d767a087506fa99f67033b1df9a06c7bbe1f9393062",
+  "digest": "ba7928db93d5a23b128b9beb2624fb00e51a2bbf8c387dd9fb7d8cdb7b88b97a",
+  "products": [
+    "correction-tape",
+    "correction-tape"
+  ],
+  "evidence": {
+    "started_at": 1797325920.0798597,
+    "arm_exit_code": 0,
+    "vision_exit_code": 1,
+    "source": "completed_dry_run.json",
+    "note": "手臂兩段正常完成；鏡頭於停止階段逾時，獨立記錄"
+  },
+  "migration": {
+    "previous_digest": "1c0aa5288c91ae683f3150bca2710db0288e4a10b6f2b1e70a4b715dfd7c96f0",
+    "right_motion_sequence_compared": true,
+    "combined_cyclic_live_verified": false,
+    "note": "沿用已實吸成功的右臂路線，新增左臂單件與循環排程待實機確認"
+  },
+  "reuse_2026_12_15_1845": {
+    "previous_digest": "0dd43b740f9ddd2cb36c5d5d2ef1736dd7f365636e90c9f7758d2fe551a6e88e",
+    "reason": "使用者指示沿用 17:32 驗證，不重新空跑",
+    "changes_not_dry_run": [
+      "共用提前量 2.0 -> 2.4 秒（右臂也使用）",
+      "左臂額外提前 +0.5 秒（左臂合計 2.9 秒）",
+      "程式加入左臂額外提前（右臂不讀取）"
+    ],
+    "combined_cyclic_live_verified": false
+  }
+}

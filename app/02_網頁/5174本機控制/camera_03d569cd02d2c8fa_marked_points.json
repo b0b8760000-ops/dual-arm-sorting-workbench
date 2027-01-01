@@ -1,0 +1,219 @@
+{
+  "camera_index": 1,
+  "device_id": "03d569cd02d2c8fa",
+  "image_width": 1280,
+  "image_height": 720,
+  "world_unit": "mm",
+  "pixel_to_conveyor_homography": [
+    [
+      -2.6128938901544316,
+      -1.4946336258136514,
+      -4916.166739556372
+    ],
+    [
+      -3.664750251881056,
+      -4.3693079948179765,
+      2653.7089170625363
+    ],
+    [
+      -0.012094413052475531,
+      -0.0020862961802598254,
+      0.9999999999999999
+    ]
+  ],
+  "marker_observations": [
+    {
+      "id": "l01",
+      "pixel_u": 1096.0,
+      "pixel_v": 483.0,
+      "world_x_mm": 650.0,
+      "world_y_mm": 260.0
+    },
+    {
+      "id": "l02",
+      "pixel_u": 1088.0,
+      "pixel_v": 280.0,
+      "world_x_mm": 650.0,
+      "world_y_mm": 200.0
+    },
+    {
+      "id": "l03",
+      "pixel_u": 1087.0,
+      "pixel_v": 215.0,
+      "world_x_mm": 650.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "l11",
+      "pixel_u": 796.0,
+      "pixel_v": 520.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 260.0
+    },
+    {
+      "id": "l21",
+      "pixel_u": 681.0,
+      "pixel_v": 534.0,
+      "world_x_mm": 900.0,
+      "world_y_mm": 260.0
+    },
+    {
+      "id": "l31",
+      "pixel_u": 593.0,
+      "pixel_v": 544.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 260.0
+    },
+    {
+      "id": "l41",
+      "pixel_u": 522.0,
+      "pixel_v": 554.0,
+      "world_x_mm": 1100.0,
+      "world_y_mm": 260.0
+    },
+    {
+      "id": "l51",
+      "pixel_u": 467.0,
+      "pixel_v": 562.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 260.0
+    },
+    {
+      "id": "l12",
+      "pixel_u": 799.0,
+      "pixel_v": 368.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 200.0
+    },
+    {
+      "id": "l13",
+      "pixel_u": 802.0,
+      "pixel_v": 321.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 180.0
+    },
+    {
+      "id": "l14",
+      "pixel_u": 807.0,
+      "pixel_v": 136.0,
+      "world_x_mm": 800.0,
+      "world_y_mm": 100.0
+    },
+    {
+      "id": "l22",
+      "pixel_u": 684.0,
+      "pixel_v": 406.0,
+      "world_x_mm": 900.0,
+      "world_y_mm": 200.0
+    },
+    {
+      "id": "l23",
+      "pixel_u": 687.0,
+      "pixel_v": 343.0,
+      "world_x_mm": 900.0,
+      "world_y_mm": 170.0
+    },
+    {
+      "id": "l24",
+      "pixel_u": 694.0,
+      "pixel_v": 204.0,
+      "world_x_mm": 900.0,
+      "world_y_mm": 100.0
+    },
+    {
+      "id": "l25",
+      "pixel_u": 695.0,
+      "pixel_v": 147.0,
+      "world_x_mm": 900.0,
+      "world_y_mm": 70.0
+    },
+    {
+      "id": "l32",
+      "pixel_u": 599.0,
+      "pixel_v": 431.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 200.0
+    },
+    {
+      "id": "l42",
+      "pixel_u": 528.0,
+      "pixel_v": 454.0,
+      "world_x_mm": 1100.0,
+      "world_y_mm": 200.0
+    },
+    {
+      "id": "l52",
+      "pixel_u": 474.0,
+      "pixel_v": 471.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 200.0
+    },
+    {
+      "id": "l33",
+      "pixel_u": 602.0,
+      "pixel_v": 378.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 170.0
+    },
+    {
+      "id": "l43",
+      "pixel_u": 533.0,
+      "pixel_v": 405.0,
+      "world_x_mm": 1100.0,
+      "world_y_mm": 170.0
+    },
+    {
+      "id": "l53",
+      "pixel_u": 477.0,
+      "pixel_v": 426.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 170.0
+    },
+    {
+      "id": "l34",
+      "pixel_u": 607.0,
+      "pixel_v": 256.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 100.0
+    },
+    {
+      "id": "l35",
+      "pixel_u": 612.0,
+      "pixel_v": 204.0,
+      "world_x_mm": 1000.0,
+      "world_y_mm": 70.0
+    },
+    {
+      "id": "l44",
+      "pixel_u": 541.0,
+      "pixel_v": 295.0,
+      "world_x_mm": 1100.0,
+      "world_y_mm": 100.0
+    },
+    {
+      "id": "l45",
+      "pixel_u": 544.0,
+      "pixel_v": 248.0,
+      "world_x_mm": 1100.0,
+      "world_y_mm": 70.0
+    },
+    {
+      "id": "l54",
+      "pixel_u": 486.0,
+      "pixel_v": 328.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 100.0
+    },
+    {
+      "id": "l55",
+      "pixel_u": 490.0,
+      "pixel_v": 286.0,
+      "world_x_mm": 1200.0,
+      "world_y_mm": 70.0
+    }
+  ],
+  "fit_error_mm": {
+    "mean": 2.108758814416379,
+    "max": 9.18335053736611
+  }
+}

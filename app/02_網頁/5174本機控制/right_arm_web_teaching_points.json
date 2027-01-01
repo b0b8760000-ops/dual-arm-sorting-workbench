@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "purpose": "temporary right-arm low-Z world-to-robot teaching",
+  "points": [
+    {
+      "id": "P32",
+      "world_x_mm": 900.0,
+      "world_y_mm": 100.0,
+      "target_z_mm": 52.46,
+      "cartesian": {
+        "x": 205.687,
+        "y": 12.038,
+        "z": 52.457,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-09-15T01:53:53Z"
+    },
+    {
+      "id": "P22",
+      "world_x_mm": 800.0,
+      "world_y_mm": 100.0,
+      "target_z_mm": 52.44,
+      "cartesian": {
+        "x": 205.66,
+        "y": 112.035,
+        "z": 52.444,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-09-15T01:55:11Z"
+    },
+    {
+      "id": "V1",
+      "world_x_mm": 700.0,
+      "world_y_mm": 20.0,
+      "target_z_mm": 52.44,
+      "cartesian": {
+        "x": 127.673,
+        "y": 214.997,
+        "z": 52.442,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-09-15T02:05:05Z"
+    },
+    {
+      "id": "P42",
+      "world_x_mm": 1000.0,
+      "world_y_mm": 100.0,
+      "target_z_mm": 52.45,
+      "cartesian": {
+        "x": 207.676,
+        "y": -86.013,
+        "z": 52.445,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-09-15T02:14:16Z"
+    },
+    {
+      "id": "P51",
+      "world_x_mm": 1100.0,
+      "world_y_mm": 70.0,
+      "target_z_mm": 52.46,
+      "cartesian": {
+        "x": 174.67,
+        "y": -186.022,
+        "z": 52.46,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-09-15T02:17:04Z"
+    },
+    {
+      "id": "V2",
+      "world_x_mm": 1160.0,
+      "world_y_mm": 20.0,
+      "target_z_mm": 52.47,
+      "cartesian": {
+        "x": 124.653,
+        "y": -246.032,
+        "z": 52.468,
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.0
+      },
+      "recorded_at_utc": "2026-09-15T02:20:36Z"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+.venv*/
+.vision-venv/
+__pycache__/
+*.pyc
+dist/
+/web/site*/
+*.log
+*.sqlite
+.stop*
+robot_control_web/data/
+v4_data/
+.env*

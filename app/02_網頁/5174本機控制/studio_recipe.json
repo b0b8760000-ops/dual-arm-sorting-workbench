@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "name": "我的工作站",
+  "saved": true,
+  "scale": {
+    "arms": 2,
+    "cameras": 3,
+    "lanes": 4,
+    "products": 2
+  },
+  "arms": [
+    {
+      "id": "right",
+      "name": "右手臂",
+      "model": "WLKATA Mirobot",
+      "port": "COM3",
+      "base": {
+        "x": null,
+        "y": null,
+        "z": null,
+        "yaw_deg": null
+      },
+      "lanes": [
+        "L3",
+        "L4"
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左手臂",
+      "model": "WLKATA Mirobot",
+      "port": null,
+      "base": {
+        "x": null,
+        "y": null,
+        "z": null,
+        "yaw_deg": null
+      },
+      "lanes": [
+        "L1",
+        "L2"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "id": "cam1",
+      "device_id": "03d569cd02d2c8fa",
+      "name": "左",
+      "role": "verify",
+      "lanes": [],
+      "fps": null
+    },
+    {
+      "id": "cam2",
+      "device_id": "e7da593d77fcf42b",
+      "name": "主辨識",
+      "role": "detect",
+      "lanes": [],
+      "fps": null
+    },
+    {
+      "id": "cam3",
+      "device_id": "8104322c0d82309c",
+      "name": "右",
+      "role": "verify",
+      "lanes": [],
+      "fps": null
+    }
+  ],
+  "world": {
+    "x_direction": "順著皮帶往下游",
+    "y_direction": "從右側鐵邊往內",
+    "z_direction": "往上",
+    "ruler_reference": "右側鐵邊外緣",
+    "confirmed": false
+  },
+  "lanes": [
+    {
+      "id": "L4",
+      "y_min_mm": 0,
+      "y_max_mm": 67.5,
+      "enabled": true,
+      "arm": "right",
+      "cameras": []
+    },
+    {
+      "id": "L3",
+      "y_min_mm": 67.5,
+      "y_max_mm": 125.5,
+      "enabled": true,
+      "arm": "right",
+      "cameras": []
+    },
+    {
+      "id": "L2",
+      "y_min_mm": 187.5,
+      "y_max_mm": 245,
+      "enabled": true,
+      "arm": "left",
+      "cameras": []
+    },
+    {
+      "id": "L1",
+      "y_min_mm": 245,
+      "y_max_mm": 310,
+      "enabled": true,
+      "arm": "left",
+      "cameras": []
+    }
+  ],
+  "products": [
+    {
+      "id": "eraser",
+      "name": "橡皮擦",
+      "size_mm": [
+        45,
+        20
+      ],
+      "thickness_mm": null,
+      "placement_tip": "素面朝上、瑕疵畫黑線"
+    },
+    {
+      "id": "correction-tape",
+      "name": "立可帶",
+      "size_mm": [
+        112,
+        30
+      ],
+      "thickness_mm": null,
+      "placement_tip": ""
+    }
+  ],
+  "rules": {
+    "multi_defect_single_pick": true,
+    "late_policy": "skip",
+    "undecided_policy": "ignore",
+    "only_recognize_unassigned_lanes": true
+  },
+  "assignment": {
+    "mode": "by_lane"
+  },
+  "lane_timing": {},
+  "checklist": {
+    "created_at": "2026-12-11T05:11:42.447Z",
+    "trial": {
+      "to_box": "2026-12-14T07:05:48.592Z",
+      "single": "2026-12-14T07:08:25.296Z"
+    }
+  },
+  "verified": {},
+  "layout": {
+    "boxes": {}
+  },
+  "planning": {
+    "strategy": "balanced"
+  },
+  "notes": "",
+  "updated_at_utc": "2026-12-14T07:08:25+00:00"
+}
