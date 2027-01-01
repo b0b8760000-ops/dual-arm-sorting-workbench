@@ -1,4 +1,4 @@
-﻿# 重建 V4 的三個 Python 環境，全部放在 C:\RobotArmV4\app 內。可重複執行。
+﻿# 重建 V4 的三個 Python 環境，全部放在本專案的 app 資料夾內。可重複執行。
 $ErrorActionPreference = 'Stop'
 $App = Split-Path -Parent $PSScriptRoot
 $Root = Join-Path $App '02_網頁\5174本機控制'
